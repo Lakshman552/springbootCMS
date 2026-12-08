@@ -1,0 +1,512 @@
+
+/* =====================================
+   COURSEHUB - PREMIUM DARK THEME
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #080e1c;
+    --surface: #111c30;
+    --surface-light: #17253d;
+    --primary: #3985ff;
+    --cyan: #13c8df;
+    --text: #edf4ff;
+    --muted: #91a2bd;
+    --border: rgba(148, 174, 215, 0.17);
+    --danger: #ef5350;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text);
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(37, 99, 235, 0.20),
+            transparent 32%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(6, 182, 212, 0.13),
+            transparent 32%
+        ),
+        linear-gradient(135deg, #080e1c, #101b31 55%, #071421);
+
+    background-attachment: fixed;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+nav {
+    width: 100%;
+    min-height: 75px;
+    padding: 0 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    background: rgba(10, 18, 34, 0.90);
+    border-bottom: 1px solid var(--border);
+
+    backdrop-filter: blur(18px);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.20);
+}
+
+.brand {
+    color: #59a0ff;
+    font-size: 27px;
+    font-weight: 900;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+nav span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =====================================
+   MAIN CONTAINER
+===================================== */
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+
+    flex: 1;
+
+    margin: 42px auto;
+    padding: 45px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(22, 35, 58, 0.96),
+        rgba(13, 25, 44, 0.96)
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 20px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.35),
+        0 0 35px rgba(37, 99, 235, 0.05);
+}
+
+/* =====================================
+   HEADINGS AND TEXT
+===================================== */
+
+h1 {
+    font-size: 55px;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+h3 {
+    color: #69a9ff;
+    margin-bottom: 12px;
+}
+
+p {
+    color: var(--muted);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+a {
+    color: #66a9ff;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: var(--cyan);
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+button,
+.btn {
+    display: inline-block;
+
+    padding: 13px 23px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        110deg,
+        #286bfa,
+        #08a9c6
+    );
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s;
+
+    box-shadow: 0 7px 20px rgba(37, 99, 235, 0.20);
+}
+
+button:hover,
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(6, 182, 212, 0.22);
+    color: white;
+}
+
+.secondary {
+    background: #243550;
+    color: #dceaff;
+    box-shadow: none;
+}
+
+.danger {
+    background: linear-gradient(110deg, #dc3545, #b91c1c);
+    color: white;
+    padding: 9px 15px;
+}
+
+/* =====================================
+   LOGIN AND REGISTRATION FORMS
+===================================== */
+
+form:not(.inline) {
+    display: grid;
+    gap: 17px;
+    max-width: 650px;
+    margin: 25px 0;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 15px 17px;
+
+    background: #0b1629;
+
+    border: 1px solid #2a3c59;
+    border-radius: 10px;
+
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #71839f;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+
+    border-color: #3985ff;
+
+    box-shadow: 0 0 0 3px rgba(57, 133, 255, 0.15);
+}
+
+input[type="number"] {
+    color: white;
+}
+
+form:not(.inline) button {
+    width: 100%;
+    margin-top: 5px;
+}
+
+/* =====================================
+   DASHBOARD STATISTICS
+===================================== */
+
+.stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(190px, 1fr));
+
+    gap: 20px;
+
+    margin: 25px 0;
+}
+
+.stats div {
+    padding: 25px;
+
+    background: linear-gradient(
+        145deg,
+        #1b3151,
+        #14233a
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    color: #b9cce8;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.16);
+
+    transition: 0.3s;
+}
+
+.stats div:hover {
+    transform: translateY(-4px);
+    border-color: rgba(57, 133, 255, 0.5);
+}
+
+.stats strong {
+    display: block;
+
+    font-size: 34px;
+
+    color: #59a0ff;
+
+    margin-top: 12px;
+}
+
+/* =====================================
+   DASHBOARD TILES
+===================================== */
+
+.tiles {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(210px, 1fr));
+
+    gap: 20px;
+
+    margin: 25px 0;
+}
+
+.tiles a {
+    display: block;
+
+    padding: 28px 23px;
+
+    background: linear-gradient(
+        145deg,
+        #1b3151,
+        #14233a
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    color: #dceaff;
+
+    text-decoration: none;
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+.tiles a:hover {
+    transform: translateY(-5px);
+
+    background: linear-gradient(
+        145deg,
+        #214a7d,
+        #173550
+    );
+
+    border-color: #3985ff;
+}
+
+/* =====================================
+   TABLE DESIGN
+===================================== */
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin: 25px 0;
+
+    background: #111e32;
+
+    border: 1px solid var(--border);
+
+    border-radius: 12px;
+    overflow: hidden;
+
+    font-size: 14px;
+}
+
+th {
+    padding: 17px 15px;
+
+    text-align: left;
+
+    background: #1c3455;
+
+    color: #78b5ff;
+
+    font-size: 13px;
+    letter-spacing: 0.4px;
+}
+
+td {
+    padding: 16px 15px;
+
+    color: #c7d5e9;
+
+    border-bottom: 1px solid var(--border);
+}
+
+tr:hover td {
+    background: rgba(57, 133, 255, 0.08);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Inline forms inside table rows */
+
+.inline {
+    display: inline;
+}
+
+.inline button {
+    margin: 3px;
+}
+
+/* =====================================
+   ALERT MESSAGES
+===================================== */
+
+.error {
+    padding: 13px 16px;
+
+    background: rgba(239, 68, 68, 0.12);
+
+    border: 1px solid rgba(239, 68, 68, 0.35);
+
+    border-radius: 9px;
+
+    color: #ff8888;
+}
+
+.success {
+    padding: 13px 16px;
+
+    background: rgba(16, 185, 129, 0.12);
+
+    border: 1px solid rgba(16, 185, 129, 0.35);
+
+    border-radius: 9px;
+
+    color: #65e5b5;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    width: 100%;
+
+    padding: 23px;
+
+    text-align: center;
+
+    color: #7588a5;
+
+    font-size: 13px;
+
+    background: rgba(8, 14, 28, 0.75);
+
+    border-top: 1px solid var(--border);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media(max-width: 768px) {
+
+    nav {
+        padding: 0 5%;
+        min-height: 65px;
+    }
+
+    .brand {
+        font-size: 23px;
+    }
+
+    nav span {
+        font-size: 11px;
+        text-align: right;
+    }
+
+    .container {
+        width: 94%;
+        margin: 25px auto;
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .stats,
+    .tiles {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th, td {
+        padding: 12px;
+    }
+
+    form:not(.inline) {
+        max-width: 100%;
+    }
+}

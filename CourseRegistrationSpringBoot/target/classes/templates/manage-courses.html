@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>CourseHub</title>
+	<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+	<nav><a class="brand" href="/">CourseHub</a><span>Course Registration System</span></nav>
+	<main class="container">
+		<h2>Manage Courses</h2><a class="btn" href="/admin/courses/add">Add Course</a>
+		<table>
+			<tr>
+				<th>Name</th>
+				<th>Duration</th>
+				<th>Fees</th>
+				<th>Actions</th>
+			</tr>
+			<tr th:each="c:${courses}">
+				<td th:text="${c.courseName}"></td>
+				<td th:text="${c.duration}"></td>
+				<td th:text="${c.fees}"></td>
+				<td><a th:href="@{/admin/courses/edit/{id}(id=${c.courseId})}">Edit</a>
+					<form class="inline" th:action="@{/admin/courses/delete/{id}(id=${c.courseId})}" method="post">
+						<button class="danger">Delete</button></form>
+				</td>
+			</tr>
+		</table><a href="/admin/dashboard">Back</a>
+	</main>
+	<footer>© CourseHub · Course Registration System</footer>
+</body>
+
+</html>

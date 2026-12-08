@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>CourseHub - Learning Platform</title>
+
+	<link rel="stylesheet" href="/css/style.css">
+
+	<style>
+		.home-hero {
+			display: grid;
+			grid-template-columns: 1.2fr 0.8fr;
+			gap: 35px;
+			align-items: center;
+			padding: 25px 0;
+		}
+
+		.home-hero h1 {
+			font-size: clamp(38px, 5vw, 62px);
+			line-height: 1.15;
+		}
+
+		.home-hero h1 span {
+			color: #13c8df;
+		}
+
+		.home-hero p {
+			font-size: 16px;
+			max-width: 550px;
+			margin: 20px 0;
+		}
+
+		.home-art {
+			padding: 55px 25px;
+			text-align: center;
+			border-radius: 22px;
+			background: linear-gradient(145deg, #1d4ed8, #087d9c);
+			box-shadow: 0 15px 45px #0006;
+		}
+
+		.home-art .cap {
+			font-size: 75px;
+		}
+
+		.home-art h2 {
+			margin-top: 15px;
+		}
+
+		.home-features {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 18px;
+			margin-top: 40px;
+		}
+
+		.home-feature {
+			padding: 23px;
+			border: 1px solid var(--border);
+			border-radius: 15px;
+			background: #14233a;
+		}
+
+		.home-feature .symbol {
+			font-size: 30px;
+		}
+
+		.home-feature h3 {
+			margin-top: 12px;
+		}
+
+		.home-login {
+			margin-top: 25px;
+		}
+
+		@media(max-width: 768px) {
+
+			.home-hero,
+			.home-features {
+				grid-template-columns: 1fr;
+			}
+		}
+	</style>
+</head>
+
+<body>
+
+	<nav>
+		<a href="/" class="brand">CourseHub</a>
+		<span>Course Registration System</span>
+	</nav>
+
+	<main class="container">
+
+		<section class="home-hero">
+
+			<div>
+
+				<p style="color:#13c8df;font-weight:bold;">
+					YOUR FUTURE STARTS HERE
+				</p>
+
+				<h1>
+					Learn Today.<br>
+					<span>Lead Tomorrow.</span>
+				</h1>
+
+				<p>
+					Explore professional courses, improve your
+					knowledge and develop the skills needed
+					to build your successful career.
+				</p>
+
+				<a href="/courses" class="btn">
+					Browse Courses →
+				</a>
+
+				<a href="/register" class="btn secondary">
+					Register Now
+				</a>
+
+				<div class="home-login">
+					<a href="/login">Student Login</a>
+					&nbsp; | &nbsp;
+					<a href="/admin/login">Admin Login</a>
+				</div>
+
+			</div>
+
+			<div class="home-art">
+
+				<div class="cap">🎓</div>
+
+				<h2>Start Your Journey</h2>
+
+				<p style="color:#e0f2fe;">
+					Learn. Improve. Achieve.
+				</p>
+
+			</div>
+
+		</section>
+
+
+		<section class="home-features">
+
+			<div class="home-feature">
+				<div class="symbol">📚</div>
+				<h3>Explore Courses</h3>
+				<p>Discover courses and develop new skills.</p>
+			</div>
+
+			<div class="home-feature">
+				<div class="symbol">📝</div>
+				<h3>Easy Registration</h3>
+				<p>Register and enroll in your favourite courses.</p>
+			</div>
+
+			<div class="home-feature">
+				<div class="symbol">📊</div>
+				<h3>Manage Learning</h3>
+				<p>View and manage your course registrations.</p>
+			</div>
+
+		</section>
+
+	</main>
+
+	<footer>
+		© 2026 CourseHub · Course Registration System
+	</footer>
+
+</body>
+
+</html>
